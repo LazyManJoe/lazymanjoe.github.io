@@ -17,7 +17,7 @@ search: true
 # Sidebar author card
 author:
   name: LazyManJoe
-  avatar: "/assets/images/bio-photo.png"
+  avatar: "/assets/images/profile.jpg"
   bio: "Building things and writing about them."
   
   links:
