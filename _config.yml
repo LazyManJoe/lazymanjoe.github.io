@@ -19,15 +19,15 @@ author:
   name: LazyManJoe
   bio: "Building things and writing about them."
   links:
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/LazyManJoe"
+   # - label: "GitHub"
+   #   icon: "fab fa-fw fa-github"
+   #   url: "https://github.com/LazyManJoe"
 
 footer:
   links:
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/LazyManJoe"
+   # - label: "GitHub"
+   #   icon: "fab fa-fw fa-github"
+   #   url: "https://github.com/LazyManJoe"
 
 # Posts
 permalink: /:year/:month/:day/:title/
