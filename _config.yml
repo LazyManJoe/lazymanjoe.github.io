@@ -10,7 +10,7 @@ timezone: Europe/Amsterdam
 
 # Theme: Minimal Mistakes, loaded straight from GitHub
 remote_theme: mmistakes/minimal-mistakes
-minimal_mistakes_skin: air   # also: air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise
+minimal_mistakes_skin: default   # also: air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise
 logo: "/assets/images/lmj-logo.png"
 search: true
 
@@ -19,9 +19,9 @@ author:
   name: LazyManJoe
   bio: "Building things and writing about them."
   links:
-   # - label: "GitHub"
-   #   icon: "fab fa-fw fa-github"
-   #   url: "https://github.com/LazyManJoe"
+    - label: "YouTube"
+      icon: "fab fa-fw fa-youtube"
+   #   url: "https://youtube.com/@LazyManJoe"
 
 footer:
   links:
