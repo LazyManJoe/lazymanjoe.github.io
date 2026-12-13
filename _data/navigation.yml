@@ -1,0 +1,6 @@
+# Links in the top menu
+main:
+  - title: "Posts"
+    url: /posts/
+  - title: "About"
+    url: /about/

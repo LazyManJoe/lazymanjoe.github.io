@@ -1,8 +1,8 @@
 ---
-layout: post
 title: "Hello, world"
 date: 2026-12-13 12:00:00 +0100
 categories: meta
+tags: [blog]
 ---
 
 This is the first post on my new blog, hosted for free on GitHub Pages.

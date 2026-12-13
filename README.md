@@ -1,6 +1,6 @@
 # lazymanjoe.github.io
 
-My Jekyll blog, hosted on GitHub Pages at https://lazymanjoe.github.io
+My Jekyll blog (Minimal Mistakes theme), hosted on GitHub Pages at https://lazymanjoe.github.io
 
 ## Publish it (first time)
 
@@ -44,3 +44,10 @@ bundle exec jekyll serve
 ```
 
 Then open http://localhost:4000
+
+## Theme and logo
+
+- Theme: [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/), set by `remote_theme` in `_config.yml`.
+- Change colors with `minimal_mistakes_skin` (default, air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise).
+- Logo: `assets/images/lmj-logo.png`. Replace the file (same name) to change it.
+- Top menu: `_data/navigation.yml`.
