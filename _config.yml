@@ -21,7 +21,7 @@ author:
   links:
     - label: "YouTube"
       icon: "fab fa-fw fa-youtube"
-   #   url: "https://youtube.com/@LazyManJoe"
+      url: "https://youtube.com/@LazyManJoe"
 
 footer:
   links:
