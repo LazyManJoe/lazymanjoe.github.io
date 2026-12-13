@@ -1,5 +1,5 @@
 # Site settings — edit these to make the blog yours
-title: LazyManJoe's Blog
+title: Lazy Man Joe's Blog
 description: >-
   Notes, projects and things I've figured out along the way.
 url: "https://lazymanjoe.github.io"
@@ -24,10 +24,10 @@ author:
       url: "https://youtube.com/@LazyManJoe"
 
 footer:
-  links:
-   # - label: "GitHub"
-   #   icon: "fab fa-fw fa-github"
-   #   url: "https://github.com/LazyManJoe"
+   links:
+    - label: "YouTube"
+      icon: "fab fa-fw fa-youtube"
+      url: "https://youtube.com/@LazyManJoe"
 
 # Posts
 permalink: /:year/:month/:day/:title/
